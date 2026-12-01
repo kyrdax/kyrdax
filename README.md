@@ -1,7 +1,5 @@
 # Álvaro Sánchez (kyrdax)
 
-Second-year Multiplatform Application Development student
-
 I'm a developer based in Spain, currently studying Multiplatform Application Development. Under the alias **kyrdax**, I build applications focused on simplicity, functionality and clean design.
 
 ---
