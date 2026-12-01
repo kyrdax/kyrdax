@@ -17,7 +17,7 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | Kotlin, Java, SQL |
+| **Languages** | Kotlin, Java, SQL, JavaScript |
 | **Frameworks** | Compose Multiplatform, React Native |
 | **Platforms** | Android, Desktop |
 | **Databases** | SQLite |
