@@ -9,7 +9,7 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 **Education**
 
 - **[Higher Technician in Multiplatform Application Development (DAM)](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/des-aplicaciones-multiplataforma.html)** — IES San Alberto Magno (Expected graduation: 2027)
-- **[Technician in Microcomputer Systems and Networks (SMR)](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/des-aplicaciones-multiplataforma.html)** — IES San Alberto Magno (Graduated: 2025)
+- **[Technician in Microcomputer Systems and Networks (SMR)]([https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/des-aplicaciones-multiplataforma.html](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/sistemas-microniformaticos-redes.html))** — IES San Alberto Magno (Graduated: 2025)
 
 **Featured Projects**
 
