@@ -28,3 +28,5 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 **Contact**
 
 contact@kyrdax.com
+
+*Keep a reference to me. I'd hate to get garbage collected!*
