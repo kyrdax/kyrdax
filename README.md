@@ -8,8 +8,8 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 
 **Education**
 
-- **Technician in Microcomputer Systems and Networks (SMR)** — IES San Alberto Magno (Graduated: 2025)
 - **Higher Technician in Multiplatform Application Development (DAM)** — IES San Alberto Magno (Expected graduation: 2027)
+- **Technician in Microcomputer Systems and Networks (SMR)** — IES San Alberto Magno (Graduated: 2025)
 
 **Featured Projects**
 
