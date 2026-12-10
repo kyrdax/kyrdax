@@ -1,19 +1,21 @@
-# Álvaro Sánchez (kyrdax)
+# Álvaro Sánchez
 
-I'm a developer based in Spain, currently studying Multiplatform Application Development. Under the alias **kyrdax**, I build applications focused on simplicity, functionality and clean design.
+I'm a developer based in Spain, currently studying Multiplatform Application Development (DAM).
+I come from a background in systems and networks, which gives me insight into how everything works under the hood.
+I build applications to consolidate what I learn, usually around topics I'm curious about.
 
 ---
 
-## **Education**
+## Education
 
 - **[Higher Technician in Multiplatform Application Development (DAM)](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/des-aplicaciones-multiplataforma.html)** — IES San Alberto Magno (Expected graduation: 2027)
 - **[Technician in Microcomputer Systems and Networks (SMR)](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/sistemas-microniformaticos-redes.html)** — IES San Alberto Magno (Graduated: 2025)
 
-## **Featured Projects**
+## Featured Projects
 
 - **[SiteHub](https://github.com/kyrdax/SiteHub)** — A minimalist cross-platform app for saving and launching websites, built with Kotlin and Compose Multiplatform.
 
-## **Tech Stack**
+## Tech Stack
 
 | Category | Technologies |
 | :--- | :--- |
@@ -25,7 +27,7 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 
 ---
 
-## **Contact**
+## Contact
 
 contact@kyrdax.com
 
