@@ -4,16 +4,16 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 
 ---
 
-**Education**
+## **Education**
 
 - **[Higher Technician in Multiplatform Application Development (DAM)](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/des-aplicaciones-multiplataforma.html)** — IES San Alberto Magno (Expected graduation: 2027)
 - **[Technician in Microcomputer Systems and Networks (SMR)](https://todofp.es/que-estudiar/familias-profesionales/informatica-comunicaciones/sistemas-microniformaticos-redes.html)** — IES San Alberto Magno (Graduated: 2025)
 
-**Featured Projects**
+## **Featured Projects**
 
 - **[SiteHub](https://github.com/kyrdax/SiteHub)** — A minimalist cross-platform app for saving and launching websites, built with Kotlin and Compose Multiplatform.
 
-**Tech Stack**
+## **Tech Stack**
 
 | Category | Technologies |
 | :--- | :--- |
@@ -25,7 +25,7 @@ I'm a developer based in Spain, currently studying Multiplatform Application Dev
 
 ---
 
-**Contact**
+## **Contact**
 
 contact@kyrdax.com
 
