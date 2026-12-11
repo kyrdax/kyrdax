@@ -1,8 +1,8 @@
 # Álvaro Sánchez
 
-I'm a developer based in Spain, currently studying Multiplatform Application Development (DAM).
-I come from a background in systems and networks, which gives me insight into how everything works under the hood.
-I build applications to consolidate what I learn, usually around topics I'm curious about.
+I'm a developer based in Spain, currently studying Multiplatform Application Development (DAM). My background in systems and networks gives me insight into how everything works under the hood. Building real applications is how I turn what I learn and the things that interest me into something tangible.
+
+Backend development is a particular area of interest, especially understanding how the different parts of an application fit together.
 
 ---
 
